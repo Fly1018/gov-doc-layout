@@ -1,0 +1,37 @@
+{
+  "name": "gov-doc-layout",
+  "author": "Z",
+  "url": "https://github.com/Fly1018/gov-doc-layout",
+  "version": "0.3.3",
+  "minAppVersion": "3.9.0",
+  "backends": [
+    "all"
+  ],
+  "frontends": [
+    "desktop",
+    "desktop-window",
+    "browser-desktop"
+  ],
+  "disabledInPublish": true,
+  "displayName": {
+    "default": "Government Document Layout",
+    "zh-CN": "公文排版"
+  },
+  "description": {
+    "default": "Turn the SiYuan editor into an A4 Chinese official document sheet: official margins and typography, three smaller size levels, and a white or parchment paper background.",
+    "zh-CN": "把思源编辑页排成 A4 公文纸：公文版心边距与排版，三档字号可选，纸张可选纯白或羊皮纸，边写边看效果。"
+  },
+  "readme": {
+    "default": "README.md",
+    "zh-CN": "README.zh-CN.md"
+  },
+  "icon": "icon.png",
+  "preview": "preview.png",
+  "keywords": [
+    "公文",
+    "公文排版",
+    "government document",
+    "layout",
+    "A4"
+  ]
+}
